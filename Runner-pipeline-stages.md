@@ -28,8 +28,6 @@ fi
 
 ```
 
-If you are fetching from an ArcGIS FeatureServer, you can find information on how to find the right feeds and write a fetcher [in our documentation on ArcGIS runners](https://github.com/rit-hc-website/data-ingest/wiki/ArcGIS-FeatureServer).
-
 ## Parse
 | purpose | inputs | outputs |
 |-|-|-|
@@ -37,7 +35,6 @@ If you are fetching from an ArcGIS FeatureServer, you can find information on ho
 
 Many sites offer a json feed during the fetch stage, which makes the parse stage simple (the only step is conversion to `ndjson`).
 
-If you are parsing from an ArcGIS FeatureServer, you can use the shared parser - find details [in our documentation on ArcGIS runners](https://github.com/rit-hc-website/data-ingest/wiki/ArcGIS-FeatureServer).
 
 ## Normalize
 | purpose | inputs | outputs |

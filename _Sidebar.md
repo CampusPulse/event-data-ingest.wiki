@@ -10,5 +10,3 @@
 _Some pre-built tools to help fetch or parse common data types_
 
 1. [Parse `.json` to `.ndjson`](https://github.com/rit-hc-website/data-ingest/wiki/JSON-to-NDJSON-Parser)
-1. [Fetch and Parse ArcGIS FeatureServers](https://github.com/rit-hc-website/data-ingest/wiki/ArcGIS-FeatureServer)
-1. [Fetch and Parse ArcGIS MapServers](https://github.com/rit-hc-website/data-ingest/wiki/ArcGIS-MapServer)
