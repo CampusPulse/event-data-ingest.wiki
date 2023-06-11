@@ -18,12 +18,12 @@ Every single day — and every dose — matters in the fight against COVID-19. S
 
 It's easy to get up and running.
 
-1. [Find an issue you'd like to help out with](https://github.com/CAVaccineInventory/vaccine-feed-ingest/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee) and add a comment saying that you're going to take it on.
+1. [Find an issue you'd like to help out with](https://github.com/rit-hc-website/data-ingest/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee) and add a comment saying that you're going to take it on.
 
-1. [Set up a development environment](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Development-environment-setup).
+2. [Set up a development environment](https://github.com/rit-hc-website/data-ingest/wiki/Development-environment-setup).
 
-1. [Read up on how our pipeline works](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner-pipeline-stages).
+3. [Read up on how our pipeline works](https://github.com/rit-hc-website/data-ingest/wiki/Runner-pipeline-stages).
 
-1. Send a pull request when you've got something ready for review.
+4. Send a pull request when you've got something ready for review.
 
-1. Pick another open issue to work on.
+5. Pick another open issue to work on.

@@ -38,7 +38,7 @@ We offer a shared fetcher - configurable via a `.yml` file - for fetching ArcGIS
 
 ### Example
 
-See [#76](https://github.com/CAVaccineInventory/vaccine-feed-ingest/pull/76) for a sample PR.
+See [#76](https://github.com/rit-hc-website/data-ingest/pull/76) for a sample PR.
 
 ### Instructions
 
@@ -89,7 +89,7 @@ We offer a shared parser - configurable via a `.yml` file - for parsing files fe
 
 ### Example
 
-See [#81](https://github.com/CAVaccineInventory/vaccine-feed-ingest/pull/81) for a sample PR.
+See [#81](https://github.com/rit-hc-website/data-ingest/pull/81) for a sample PR.
 
 ### Instructions
 

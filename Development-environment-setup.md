@@ -1,11 +1,11 @@
-To get started helping out, you need to set up the `vaccine-feed-ingest` cli. From there, you'll be able to start writing scraper [pipeline stages](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner-pipeline-stages). To date, we've built pipeline stages in `bash` and `python`, but aren't dogmatic about it.
+To get started helping out, you need to set up the `vaccine-feed-ingest` cli. From there, you'll be able to start writing scraper [pipeline stages](https://github.com/rit-hc-website/data-ingest/wiki/Runner-pipeline-stages). To date, we've built pipeline stages in `bash` and `python`, but aren't dogmatic about it.
 
 ## Quick Setup on macOS
 
 1. Clone the repository:
     
    ```sh
-   git clone https://github.com/CAVaccineInventory/vaccine-feed-ingest
+   git clone https://github.com/rit-hc-website/data-ingest
    ```
 
 1.  Navigate to your git checkout
@@ -26,8 +26,8 @@ To get started helping out, you need to set up the `vaccine-feed-ingest` cli. Fr
     poetry run vaccine-feed-ingest --help
     ```
 
-1. Head on over to [running `vaccine-feed-ingest`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Run-vaccine-feed-ingest).
+1. Head on over to [running `vaccine-feed-ingest`](https://github.com/rit-hc-website/data-ingest/wiki/Run-vaccine-feed-ingest).
 
 ## Advanced / Manual setup
 
-If you'd prefer to run commands by hand or are running Linux (or WSL), [check out the advanced setup instructions](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Manual-Development-environment-setup)
+If you'd prefer to run commands by hand or are running Linux (or WSL), [check out the advanced setup instructions](https://github.com/rit-hc-website/data-ingest/wiki/Manual-Development-environment-setup)

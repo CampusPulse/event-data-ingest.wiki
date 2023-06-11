@@ -1,6 +1,6 @@
 # Specification
 
-If you are writing the normalize stage in python then you can use the Pydantic schema objects specified in [`vaccine_feed_ingest_schema.location`](https://github.com/CAVaccineInventory/vaccine-feed-ingest-schema/blob/main/vaccine_feed_ingest_schema/location.py).
+If you are writing the normalize stage in python then you can use the Pydantic schema objects specified in [`vaccine_feed_ingest_schema.location`](https://github.com/rit-hc-website/data-ingest-schema/blob/main/vaccine_feed_ingest_schema/location.py).
 
 Schema is intended to encode the aspects of a location that are stable at at least a daily level. It is not intended to record anything that changes more frequent than daily like appointment slots available.
 

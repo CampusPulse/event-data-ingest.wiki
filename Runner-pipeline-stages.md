@@ -28,7 +28,7 @@ fi
 
 ```
 
-If you are fetching from an ArcGIS FeatureServer, you can find information on how to find the right feeds and write a fetcher [in our documentation on ArcGIS runners](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/ArcGIS-FeatureServer).
+If you are fetching from an ArcGIS FeatureServer, you can find information on how to find the right feeds and write a fetcher [in our documentation on ArcGIS runners](https://github.com/rit-hc-website/data-ingest/wiki/ArcGIS-FeatureServer).
 
 ## Parse
 | purpose | inputs | outputs |
@@ -37,16 +37,16 @@ If you are fetching from an ArcGIS FeatureServer, you can find information on ho
 
 Many sites offer a json feed during the fetch stage, which makes the parse stage simple (the only step is conversion to `ndjson`).
 
-If you are parsing from an ArcGIS FeatureServer, you can use the shared parser - find details [in our documentation on ArcGIS runners](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/ArcGIS-FeatureServer).
+If you are parsing from an ArcGIS FeatureServer, you can use the shared parser - find details [in our documentation on ArcGIS runners](https://github.com/rit-hc-website/data-ingest/wiki/ArcGIS-FeatureServer).
 
 ## Normalize
 | purpose | inputs | outputs |
 |-|-|-|
-| transform parsed `.ndjson` into our [normalized location schema](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Normalized-Location-Schema) | _path_ to output directory, _path_ to input directory | normalized [`.ndjson`](http://ndjson.org/) files, written to output directory |
+| transform parsed `.ndjson` into our [normalized location schema](https://github.com/rit-hc-website/data-ingest/wiki/Normalized-Location-Schema) | _path_ to output directory, _path_ to input directory | normalized [`.ndjson`](http://ndjson.org/) files, written to output directory |
 
-Most fields of the schema are optional - fill out as much as you can! You can [read more about the normalized schema here](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Normalized-Location-Schema).
+Most fields of the schema are optional - fill out as much as you can! You can [read more about the normalized schema here](https://github.com/rit-hc-website/data-ingest/wiki/Normalized-Location-Schema).
 
-Check out [`ak/arcgis` `normalize.py`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/runners/ak/arcgis/normalize.py) for a sample normalizer.
+Check out [`ak/arcgis` `normalize.py`](https://github.com/rit-hc-website/data-ingest/blob/main/vaccine_feed_ingest/runners/ak/arcgis/normalize.py) for a sample normalizer.
 
 :warning: If you are normalizing vaccines (`schema.Vaccine`), please normalize them to `pfizer_biontech`, `moderna`, `johnson_johnson_janssen`, or `oxford_astrazeneca`. It is okay to leave this field blank if your source data does not have vaccine type information or if it has an ambiguous field like `multiple` or `fpp` ("federal pharmacy partnership").
 
@@ -59,4 +59,4 @@ This stage interacts with VIAL - our production **V**accine **I**nformation **A*
 
 :warning: development on the match & load stage requires access to VIAL. New contributors should focus on one of the prior stages! :warning:
 
-If you are a team member looking for more information about developing on this stage, [see the readme](https://github.com/CAVaccineInventory/vaccine-feed-ingest#production-details).
+If you are a team member looking for more information about developing on this stage, [see the readme](https://github.com/rit-hc-website/data-ingest#production-details).

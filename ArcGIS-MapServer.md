@@ -29,7 +29,7 @@ There is not (yet) a shared configureable fetcher for these urls so there is not
 
 ### Example
 
-See [#110](https://github.com/CAVaccineInventory/vaccine-feed-ingest/pull/110/files) for a sample PR.
+See [#110](https://github.com/rit-hc-website/data-ingest/pull/110/files) for a sample PR.
 
 ### Instructions
 
