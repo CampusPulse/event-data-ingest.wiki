@@ -39,9 +39,9 @@ Many sites offer a json feed during the fetch stage, which makes the parse stage
 ## Normalize
 | purpose | inputs | outputs |
 |-|-|-|
-| transform parsed `.ndjson` into our [normalized location schema](https://github.com/rit-hc-website/data-ingest/wiki/Normalized-Location-Schema) | _path_ to output directory, _path_ to input directory | normalized [`.ndjson`](http://ndjson.org/) files, written to output directory |
+| transform parsed `.ndjson` into our [normalized location schema](https://github.com/rit-hc-website/data-ingest/wiki/Normalized-ApartmentComplex-Schema) | _path_ to output directory, _path_ to input directory | normalized [`.ndjson`](http://ndjson.org/) files, written to output directory |
 
-Most fields of the schema are optional - fill out as much as you can! You can [read more about the normalized schema here](https://github.com/rit-hc-website/data-ingest/wiki/Normalized-Location-Schema).
+Most fields of the schema are optional - fill out as much as you can! You can [read more about the normalized schema here](https://github.com/rit-hc-website/data-ingest/wiki/Normalized-ApartmentComplex-Schema).
 
 Check out [`ak/arcgis` `normalize.py`](https://github.com/rit-hc-website/data-ingest/blob/main/vaccine_feed_ingest/runners/ak/arcgis/normalize.py) for a sample normalizer.
 
