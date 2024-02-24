@@ -1,10 +1,10 @@
-`vaccine-feed-ingest`'s cli tool is written in Python, but you can contribute [pipeline stages](https://github.com/CampusPulse/data-ingest/wiki/Runner-pipeline-stages) in most scripting languages. Currently we run `bash` and `python`, but are open to more!
+`event-feed-ingest`'s cli tool is written in Python, but you can contribute [pipeline stages](https://github.com/CampusPulse/data-ingest/wiki/Runner-pipeline-stages) in most scripting languages. Currently we run `bash` and `python`, but are open to more!
 
-To get started helping out, you first need to set up the `vaccine-feed-ingest` cli. 
+To get started helping out, you first need to set up the `event-feed-ingest` cli. 
 
-These instructions assume you have configured `git` on your machine, have [cloned this repo](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository), and are working from the root directory of the repo (`cd vaccine-feed-ingest` after cloning).
+These instructions assume you have configured `git` on your machine, have [cloned this repo](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository), and are working from the root directory of the repo (`cd event-feed-ingest` after cloning).
 
-Once you have set up your development environment, see [running `vaccine-feed-ingest`](https://github.com/CampusPulse/data-ingest/wiki/Run-vaccine-feed-ingest).
+Once you have set up your development environment, see [running `event-feed-ingest`](https://github.com/CampusPulse/data-ingest/wiki/Run-event-feed-ingest).
 
 ## Setup for Mac
 
@@ -76,7 +76,7 @@ Once you have set up your development environment, see [running `vaccine-feed-in
 1. Test your installation!
 
     ```sh
-    poetry run vaccine-feed-ingest --help
+    poetry run event-feed-ingest --help
     ```
 
 1. *(optional, not recommended)* Install `gcloud` SDK:
@@ -145,7 +145,7 @@ Once you have set up your development environment, see [running `vaccine-feed-in
 1. Test your installation!
 
     ```sh
-    poetry run vaccine-feed-ingest --help
+    poetry run event-feed-ingest --help
     ```
 
 1. *(optional, not recommended)* Install `gcloud` SDK:

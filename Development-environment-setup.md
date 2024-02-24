@@ -1,4 +1,4 @@
-To get started helping out, you need to set up the `vaccine-feed-ingest` cli. From there, you'll be able to start writing scraper [pipeline stages](https://github.com/CampusPulse/data-ingest/wiki/Runner-pipeline-stages). To date, we've built pipeline stages in `bash` and `python`, but aren't dogmatic about it.
+To get started helping out, you need to set up the `event-feed-ingest` cli. From there, you'll be able to start writing scraper [pipeline stages](https://github.com/CampusPulse/data-ingest/wiki/Runner-pipeline-stages). To date, we've built pipeline stages in `bash` and `python`, but aren't dogmatic about it.
 
 ## Quick Setup on macOS
 
@@ -11,7 +11,7 @@ To get started helping out, you need to set up the `vaccine-feed-ingest` cli. Fr
 1.  Navigate to your git checkout
     
     ```sh
-    cd vaccine-feed-ingest
+    cd event-feed-ingest
     ```
 
 1.  Run the setup script:
@@ -23,10 +23,10 @@ To get started helping out, you need to set up the `vaccine-feed-ingest` cli. Fr
 1. Test your installation!
 
     ```sh
-    poetry run vaccine-feed-ingest --help
+    poetry run event-feed-ingest --help
     ```
 
-1. Head on over to [running `vaccine-feed-ingest`](https://github.com/CampusPulse/data-ingest/wiki/Run-vaccine-feed-ingest).
+1. Head on over to [running `event-feed-ingest`](https://github.com/CampusPulse/data-ingest/wiki/Run-event-feed-ingest).
 
 ## Advanced / Manual setup
 

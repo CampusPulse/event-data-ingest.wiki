@@ -33,7 +33,7 @@ parser: json_list
 That's it! Test your parser by running:
 
 ```
-poetry run vaccine-feed-ingest parse <state>/<site>
+poetry run event-feed-ingest parse <state>/<site>
 ```
 
 ## Complex Case
@@ -72,5 +72,5 @@ path:
 That's it! Test your parser by running:
 
 ```
-poetry run vaccine-feed-ingest parse <state>/<site>
+poetry run event-feed-ingest parse <state>/<site>
 ```
