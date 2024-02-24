@@ -1,4 +1,4 @@
-Once you have [set up your development environment](https://github.com/rit-hc-website/data-ingest/wiki/Development-environment-setup), you are ready to run the tool!
+Once you have [set up your development environment](https://github.com/CampusPulse/data-ingest/wiki/Development-environment-setup), you are ready to run the tool!
 
 ## Running `vaccine-feed-ingest`
 

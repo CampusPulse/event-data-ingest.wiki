@@ -1,10 +1,10 @@
-`vaccine-feed-ingest`'s cli tool is written in Python, but you can contribute [pipeline stages](https://github.com/rit-hc-website/data-ingest/wiki/Runner-pipeline-stages) in most scripting languages. Currently we run `bash` and `python`, but are open to more!
+`vaccine-feed-ingest`'s cli tool is written in Python, but you can contribute [pipeline stages](https://github.com/CampusPulse/data-ingest/wiki/Runner-pipeline-stages) in most scripting languages. Currently we run `bash` and `python`, but are open to more!
 
 To get started helping out, you first need to set up the `vaccine-feed-ingest` cli. 
 
 These instructions assume you have configured `git` on your machine, have [cloned this repo](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository), and are working from the root directory of the repo (`cd vaccine-feed-ingest` after cloning).
 
-Once you have set up your development environment, see [running `vaccine-feed-ingest`](https://github.com/rit-hc-website/data-ingest/wiki/Run-vaccine-feed-ingest).
+Once you have set up your development environment, see [running `vaccine-feed-ingest`](https://github.com/CampusPulse/data-ingest/wiki/Run-vaccine-feed-ingest).
 
 ## Setup for Mac
 
