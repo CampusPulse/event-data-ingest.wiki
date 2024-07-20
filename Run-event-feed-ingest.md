@@ -6,7 +6,7 @@ You can enter the poetry `venv` with the `poetry shell` command, or prefix each 
 with `poetry run`. If that sentence doesn't make sense to you - don't worry - just use `poetry run` at the start of each command!
 
 ```sh
-poetry run event-feed-ingest <fetch|parse|normalize> <site>
+poetry run event-data-ingest <fetch|parse|normalize> <site>
 ```
 
 ### Example Commands
@@ -14,28 +14,28 @@ poetry run event-feed-ingest <fetch|parse|normalize> <site>
 - List all available sites:
 
     ```sh
-    poetry run event-feed-ingest available-sites
+    poetry run event-data-ingest available-sites
     ```
 
 - Run fetch for just one site:
 
     ```sh
-    poetry run event-feed-ingest fetch ca/sf_gov
+    poetry run event-data-ingest fetch ca/sf_gov
     ```
 
 - Run fetch for all sites in CA:
 
     ```sh
-    poetry run event-feed-ingest fetch --state=ca
+    poetry run event-data-ingest fetch --state=ca
     ```
 
 - Run all stages for all sites:
 
     ```sh
-    poetry run event-feed-ingest all-stages
+    poetry run event-data-ingest all-stages
     ```
 
 - Run all stages for two sites:
 
     ```sh
-    poetry run event-feed-ingest all-stages ca/sf_gov us/vaccinespotter_org
+    poetry run event-data-ingest all-stages ca/sf_gov us/vaccinespotter_org
