@@ -17,25 +17,25 @@ poetry run event-data-ingest <fetch|parse|normalize> <site>
     poetry run event-data-ingest available-sites
     ```
 
-- Run fetch for just one site:
+- Run fetch for just one source:
 
     ```sh
-    poetry run event-data-ingest fetch ca/sf_gov
+    poetry run event-data-ingest fetch rit/athletics
     ```
 
-- Run fetch for all sites in CA:
+- Run fetch for all sources in one group (the state flag is named that way for legacy reasons and may or may not be changed later):
 
     ```sh
-    poetry run event-data-ingest fetch --state=ca
+    poetry run event-data-ingest fetch --state=rit
     ```
 
 - Run all stages for all sites:
 
-    ```sh
+    ```she
     poetry run event-data-ingest all-stages
     ```
 
 - Run all stages for two sites:
 
     ```sh
-    poetry run event-data-ingest all-stages ca/sf_gov us/vaccinespotter_org
+    poetry run event-data-ingest all-stages rit/athletics rit/events
